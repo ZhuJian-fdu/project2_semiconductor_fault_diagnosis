@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/
+data/processed/
+outputs/
+.idea/
+.vscode/
+*.tmp
+*.pt
+.ruff_cache/
+
+# 本地任务说明、认证信息及临时文件
+/任务要求.md
+.env
+.env.*
+*.pem
+*.key
+*.py[cod]
+*.joblib
+*.pth
+*.pkl
+*.ckpt
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
