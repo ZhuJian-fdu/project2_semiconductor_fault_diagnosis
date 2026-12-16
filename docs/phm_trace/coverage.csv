@@ -1,0 +1,22 @@
+split,phase,category,total,observed,multi,cool_top3,alerts
+test,control,,885,885,835,869,5
+test,post,FlowCool Pressure Dropped Below Limit,23,21,17,18,0
+test,post,Flowcool Pressure Too High Check Flowcool Pump,58,24,17,23,0
+test,post,Flowcool leak,16,5,2,5,0
+test,pre,FlowCool Pressure Dropped Below Limit,23,20,17,20,0
+test,pre,Flowcool Pressure Too High Check Flowcool Pump,58,24,16,23,0
+test,pre,Flowcool leak,16,5,3,5,0
+train,control,,4499,4499,4228,4078,336
+train,post,FlowCool Pressure Dropped Below Limit,521,439,362,404,0
+train,post,Flowcool Pressure Too High Check Flowcool Pump,218,131,103,126,0
+train,post,Flowcool leak,102,76,50,64,0
+train,pre,FlowCool Pressure Dropped Below Limit,521,431,397,380,51
+train,pre,Flowcool Pressure Too High Check Flowcool Pump,218,66,41,55,15
+train,pre,Flowcool leak,102,75,49,62,27
+val,control,,1063,1063,1005,993,54
+val,post,FlowCool Pressure Dropped Below Limit,197,165,138,155,0
+val,post,Flowcool Pressure Too High Check Flowcool Pump,57,47,39,45,0
+val,post,Flowcool leak,19,13,10,13,0
+val,pre,FlowCool Pressure Dropped Below Limit,197,119,105,114,7
+val,pre,Flowcool Pressure Too High Check Flowcool Pump,57,47,41,41,3
+val,pre,Flowcool leak,19,16,11,14,3

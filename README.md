@@ -4,7 +4,7 @@ Semiconductor Process Anomaly Detection and Fault Diagnosis
 
 用多传感器轨迹识别异常对象，定位候选时间区间、工艺步骤及相关变量。以 ST-AWFD 为核心，PHM 2018 用于停机预警，TEP 用于有注入真值的故障分类和延迟评价。项目仅涉及软件研究。
 
-[实验分析](docs/results_analysis.md) · [78 条正式实验记录](docs/results/metrics.csv) · [均值与标准差](docs/results/summary.csv) · [诊断示例](docs/results/case_1_1.png)
+[零基础导读](docs/beginner_guide.md) · [PHM 多步骤溯源](docs/phm_trace/README.md) · [实验分析](docs/results_analysis.md) · [78 条正式实验记录](docs/results/metrics.csv) · [均值与标准差](docs/results/summary.csv) · [诊断示例](docs/results/case_1_1.png)
 
 D2 官方基线中 PCA 的 Macro-F1 为 0.926，召回 1.000，误报率 0.173。单种子分步骤 PCA 达到 0.960，漏掉 10 个阳性。D1 仅两个阳性。PHM 跨设备预警表现很弱。TEP 为化工仿真，不能代表半导体设备。
 
@@ -136,3 +136,7 @@ run_phm 读取 configs/phm2018.yaml，运行三档 PCA 和中间档 CNN。PHM �
 |docs|[概览](docs/project_overview.md)、[数据](docs/data_description.md)、[模型](docs/model_theory.md)、[实验设计](docs/experiment_design.md)、[文献](docs/references.md)、[进度](docs/progress.md)|
 
 例如 outputs/reports/D2/base/pca/42/case_1_1.json 是一例真阳性。配套 CSV 给出分数和步骤排名。ST 时间、步骤与通道缺少真实定位标签，PHM 预警窗口没有异常起始真值。任何传感器解释都需要工程复核。
+
+## PHM 多步骤停机回顾
+
+[实验设计、实测结果与复跑命令](docs/phm_trace/README.md)涵盖 20 台设备的 1211 个停机事件。680 个事件前存在至少五步的连续加工轨迹。候选步骤和变量排名仍需独立验证。该实验单独保存，不计入原 78 条基准。

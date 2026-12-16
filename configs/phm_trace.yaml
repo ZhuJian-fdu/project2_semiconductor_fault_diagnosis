@@ -1,0 +1,10 @@
+seed: 42
+radius: 7200
+control_period: 86400
+quantile: 0.95
+variance: 0.95
+min_steps: 5
+workers: 3
+fit_per_tool: 30000
+max_gap: 10
+min_reference: 32

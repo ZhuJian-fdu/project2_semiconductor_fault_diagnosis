@@ -1,0 +1,12 @@
+tool,phase,multi,episodes,alarms,cool_top3
+09M02,control,False,15,2,14
+09M02,control,True,243,0,236
+09M02,pre,False,9,0,8
+09M02,pre,True,23,0,23
+10M01,control,False,20,3,18
+10M01,control,True,273,0,271
+10M01,pre,False,4,0,4
+10M01,pre,True,11,0,11
+10M02,control,False,15,0,13
+10M02,control,True,319,0,317
+10M02,pre,True,2,0,2
